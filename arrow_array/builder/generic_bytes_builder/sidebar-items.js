@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["AVERAGE_STRING_LENGTH"],"struct":["GenericByteBuilder"],"trait":["StringLikeArrayBuilder"],"type":["GenericBinaryBuilder","GenericStringBuilder"]};
